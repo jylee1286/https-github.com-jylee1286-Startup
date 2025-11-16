@@ -11,9 +11,9 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		D967F2902EC7EC5B00C52DB0 /* Startup */ = {
+		D967F2902EC7EC5B00C52DB0 /* jylee1286 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Startup;
+			path = jylee1286;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		D967F2852EC7EC5B00C52DB0 = {
 			isa = PBXGroup;
 			children = (
-				D967F2902EC7EC5B00C52DB0 /* Startup */,
+				D967F2902EC7EC5B00C52DB0 /* jylee1286 */,
 				D967F28F2EC7EC5B00C52DB0 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,7 +61,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				D967F2902EC7EC5B00C52DB0 /* Startup */,
+				D967F2902EC7EC5B00C52DB0 /* jylee1286 */,
 			);
 			name = Startup;
 			packageProductDependencies = (
@@ -265,7 +265,7 @@
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.Startup;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jylee1286;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
@@ -307,7 +307,7 @@
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.Startup;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jylee1286;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;

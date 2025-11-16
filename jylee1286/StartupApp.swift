@@ -11,7 +11,7 @@ import SwiftUI
 struct StartupApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
         }
     }
 }
